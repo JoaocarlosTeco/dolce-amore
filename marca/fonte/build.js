@@ -19,7 +19,7 @@ const COR = {
 // ---------- peças ----------
 const symbolBig = () => C.symbol();
 // versão de tamanho pequeno: filetes e serifas reforçados para favicon e avatar
-const symbolSmall = () => C.symbol({ thin: 46, st: 40, thick: 128, stem: 84, ball: 44 });
+const symbolSmall = () => C.symbol({ thin: 46, st: 40, thick: 128, stem: 84, ball: 44, eWeight: 700, eCond: 0.72 });
 
 function wordmark(align = 'left') {
   const R = L.font('bodoni-moda', 400, 'normal');
@@ -70,7 +70,7 @@ function layout(kind) {
     const w = wordmark('center');
     const wb = boundsOf([w.grupo, w.main]);
     const sym = symbolBig(); const sb = sym.bounds;
-    const sc = (wb.width * 0.40) / sb.width;
+    const sc = (wb.width * 0.52) / sb.width;
     const symP = place(sym, 0, 0, sc); const spb = symP.bounds;
     // centra pelo miolo óptico (o gancho do J pesa à esquerda)
     symP.translate(Pt(wb.center.x - spb.center.x + spb.width * 0.03, wb.y - 120 - spb.bottom));
@@ -112,7 +112,7 @@ const PIECES = [
   ['principal', 'logo-principal', 3000],
   ['horizontal', 'logo-horizontal', 3600],
   ['vertical', 'logo-vertical', 2400],
-  ['monograma', 'monograma-jma', 2000],
+  ['monograma', 'monograma', 2400],
 ];
 const manifest = [];
 for (const [kind, name, pngW] of PIECES) {
@@ -135,8 +135,8 @@ for (const [kind, name, pngW] of PIECES) {
 // monograma de tamanho pequeno (para usos abaixo de ~64 px)
 for (const sch of ['cor', 'fundo-escuro', 'monocromatica']) {
   const { svg } = toSVG(layout('monograma-pequeno'), SCHEMES[sch]);
-  write(`svg/monograma-jma-pequeno-${sch}.svg`, svg);
-  writePNG(`png/monograma-jma-pequeno-${sch}.png`, svg, 512);
+  write(`svg/monograma-pequeno-${sch}.svg`, svg);
+  writePNG(`png/monograma-pequeno-${sch}.png`, svg, 512);
 }
 
 // ---------- 7: favicon e perfil ----------
@@ -150,16 +150,16 @@ function tile(size, { small = false, bg = COR.vinho, fg = COR.marfim, circle = f
   const shape = circle ? `<circle cx="${size / 2}" cy="${size / 2}" r="${size / 2}" fill="${bg}"/>` : `<rect width="${size}" height="${size}" fill="${bg}"/>`;
   return L.svgDoc(size, size, shape + `<path fill="${fg}" d="${c.pathData}"/>`, { title: 'Grupo Dolce Amore' });
 }
-const fav = tile(64, { small: true, fill: 0.86 });
+const fav = tile(64, { small: true, fill: 0.96 });
 write('favicon/favicon.svg', fav);
 const icoPNGs = [];
 for (const sz of [16, 32, 48]) {
   const f = path.join(OUT, `favicon/favicon-${sz}.png`); fs.mkdirSync(path.dirname(f), { recursive: true });
   L.renderPNG(fav, f, sz); icoPNGs.push([sz, fs.readFileSync(f)]);
 }
-writePNG('favicon/apple-touch-icon.png', tile(180, { small: true, fill: 0.66 }), 180);
-writePNG('favicon/icon-192.png', tile(192, { small: true, fill: 0.66 }), 192);
-writePNG('favicon/icon-512.png', tile(512, { fill: 0.56 }), 512);
+writePNG('favicon/apple-touch-icon.png', tile(180, { small: true, fill: 0.74 }), 180);
+writePNG('favicon/icon-192.png', tile(192, { small: true, fill: 0.74 }), 192);
+writePNG('favicon/icon-512.png', tile(512, { fill: 0.66 }), 512);
 // .ico com PNGs embutidos
 {
   const n = icoPNGs.length; const head = Buffer.alloc(6 + 16 * n);
@@ -174,10 +174,10 @@ writePNG('favicon/icon-512.png', tile(512, { fill: 0.56 }), 512);
   write('favicon/favicon.ico', Buffer.concat([head, ...icoPNGs.map(x => x[1])]));
 }
 // perfil do Instagram (1080, o símbolo cabe no recorte circular)
-const ig = tile(1080, { fill: 0.5 });
+const ig = tile(1080, { fill: 0.62 });
 write('instagram/perfil-instagram.svg', ig);
 writePNG('instagram/perfil-instagram.png', ig, 1080);
-const igLight = tile(1080, { fill: 0.5, bg: COR.marfim, fg: COR.vinho });
+const igLight = tile(1080, { fill: 0.62, bg: COR.marfim, fg: COR.vinho });
 write('instagram/perfil-instagram-claro.svg', igLight);
 writePNG('instagram/perfil-instagram-claro.png', igLight, 1080);
 
@@ -204,7 +204,7 @@ for (const [sch, fill] of [['cor', COR.ouro], ['fundo-escuro', COR.champanhe], [
 }
 
 // ---------- conceitos explorados (registro do processo) ----------
-for (const [k, fn] of [['A-classico-editorial', C.conceptA], ['B-organico', C.conceptB], ['C-contemporaneo', C.conceptC]]) {
+for (const [k, fn] of [['A-classico-editorial', C.conceptA], ['B-organico', C.conceptB], ['C-contemporaneo', C.conceptC], ['D-acorde-jma-trio', () => C.symbol({ e: false })]]) {
   const { svg } = toSVG([{ item: fn(), role: 'symbol' }], { symbol: COR.vinho });
   write(`processo/conceito-${k}.svg`, svg);
   writePNG(`processo/conceito-${k}.png`, svg, 1400);

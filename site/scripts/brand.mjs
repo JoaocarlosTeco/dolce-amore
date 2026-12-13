@@ -17,8 +17,8 @@ function read(file) {
   return { viewBox, paths };
 }
 
-const mono = read('svg/monograma-jma-cor.svg');
-const monoSmall = read('svg/monograma-jma-pequeno-cor.svg');
+const mono = read('svg/monograma-cor.svg');
+const monoSmall = read('svg/monograma-pequeno-cor.svg');
 const wordmark = read('svg/logo-principal-cor.svg'); // [main(vinho), grupo(bordô)] na ordem do arquivo
 const ramo = read('svg/ramo-apoio-cor.svg');
 

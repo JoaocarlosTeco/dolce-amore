@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: "Grupo Dolce Amore",
       title: seo.title,
       description: seo.description,
-      images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Monograma JMA e o nome Grupo Dolce Amore" }],
+      images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Monograma JMAE e o nome Grupo Dolce Amore" }],
     },
     twitter: { card: "summary_large_image", images: ["/og.jpg"] },
     formatDetection: { telephone: false },

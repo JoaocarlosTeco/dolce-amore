@@ -1,4 +1,4 @@
-// Três conceitos de monograma JMA + o símbolo final.
+// Três conceitos de monograma JMA + o símbolo final (JMAE desde que o Emerson entrou).
 const L = require('./lib');
 const { paper } = L;
 const Pt = (x, y) => new paper.Point(x, y);
@@ -148,7 +148,26 @@ function symbol(o = {}) {
   parts.push(seg([lx - 1, yb], [rx + 4, yb], t * 0.95));
   // serifas em filete: topo da haste e pé do A
   parts.push(new paper.Path.Rectangle({ point: [sx - S / 2 - (o.serifL ?? 54), -H], size: [S + (o.serifL ?? 54) + 2, st], insert: false }));
-  parts.push(new paper.Path.Rectangle({ point: [fr - T * 0.6 - 48, -st], size: [T * 1.15 + 96, st], insert: false }));
+  const footL = fr - T * 0.6 - 48;
+  if (o.e === false) {
+    parts.push(new paper.Path.Rectangle({ point: [footL, -st], size: [T * 1.15 + 96, st], insert: false }));
+    return L.unite(...parts);
+  }
+  // E do Emerson: o E da Bodoni Moda (a mesma fonte do nome), estreitado para o ritmo do símbolo.
+  // A serifa do pé do A segue reta e encosta na base do E: a linha de base vira uma só.
+  const footR = footL + T * 1.15 + 96;
+  const f = L.font('bodoni-moda', o.eWeight ?? 400, 'normal');
+  const e = L.textPath(f, 'E', 0, 0, 1000);
+  const eb = e.bounds, s = H / eb.height;
+  e.scale(s * (o.eCond ?? 0.66), s, Pt(0, 0));
+  const nb = e.bounds;
+  e.translate(Pt(footR - 6 - nb.x, -nb.bottom));
+  // espessura da serifa de baixo do E, medida na ponta esquerda, para o pé do A ter a mesma
+  const probe = new paper.Path.Line({ from: [e.bounds.x + 4, -H * 0.3], to: [e.bounds.x + 4, 10], insert: false });
+  const ys = e.getIntersections(probe).map(i => i.point.y);
+  const baseT = ys.length ? -Math.min(...ys) : st;
+  parts.push(new paper.Path.Rectangle({ point: [footL, -baseT], size: [e.bounds.x + 8 - footL, baseT], insert: false }));
+  parts.push(e);
   return L.unite(...parts);
 }
 

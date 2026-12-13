@@ -1,6 +1,6 @@
 # Grupo Dolce Amore
 
-Música ao vivo para casamentos e celebrações em Aracaju, Sergipe. João, Mariana e Augusto.
+Música ao vivo para casamentos e celebrações em Aracaju, Sergipe. João, Mariana, Augusto e Emerson.
 
 | Pasta | O que tem |
 |---|---|

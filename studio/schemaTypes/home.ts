@@ -13,7 +13,7 @@ export const home = defineType({
   fields: [
     defineField({ name: "tagline", title: "Frase principal", type: "text", rows: 2, group: "abertura" }),
     defineField({ name: "intro", title: "Apresentação curta", type: "text", rows: 3, group: "abertura" }),
-    { ...photo("heroImage", "Foto de abertura", "Vertical, de preferência com os três. Mínimo 1600 px de largura."), group: "abertura" },
+    { ...photo("heroImage", "Foto de abertura", "Vertical, de preferência com os quatro. Mínimo 1600 px de largura."), group: "abertura" },
     defineField({
       name: "heroVideoMp4",
       title: "Vídeo de abertura (opcional)",
@@ -28,12 +28,12 @@ export const home = defineType({
     defineField({
       name: "aboutProvisional",
       title: "Texto ainda provisório",
-      description: "Marque enquanto a história não estiver aprovada pelos três. O site mostra o selo \"texto provisório\".",
+      description: "Marque enquanto a história não estiver aprovada por todos. O site mostra o selo \"texto provisório\".",
       type: "boolean",
       initialValue: true,
       group: "grupo",
     }),
-    { ...photo("groupPhoto", "Foto do grupo", "Horizontal, com os três."), group: "grupo" },
+    { ...photo("groupPhoto", "Foto do grupo", "Horizontal, com os quatro."), group: "grupo" },
     defineField({
       name: "steps",
       title: "Passos do atendimento",

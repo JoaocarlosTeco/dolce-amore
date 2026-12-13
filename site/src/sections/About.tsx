@@ -5,7 +5,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import type { SiteContent } from "@/content/types";
 
 // desalinho proposital: cada retrato começa numa altura diferente
-const offsets = ["md:mt-0", "md:mt-40", "md:mt-16"];
+const offsets = ["", "md:mt-28 lg:mt-36", "lg:mt-12", "md:mt-28 lg:mt-24"];
 
 export function About({ about }: { about: SiteContent["about"] }) {
   return (
@@ -33,18 +33,18 @@ export function About({ about }: { about: SiteContent["about"] }) {
       </Reveal>
 
       <div className="shell mt-24 md:mt-36">
-        <ul className="grid gap-20 md:grid-cols-3 md:gap-[clamp(1.5rem,3vw,3.5rem)]">
+        <ul className="grid gap-20 md:grid-cols-2 md:gap-x-[clamp(2rem,5vw,4rem)] md:gap-y-12 lg:grid-cols-4 lg:gap-x-[clamp(1.25rem,2.2vw,2.5rem)]">
           {about.members.map((m, i) => (
             <Reveal as="li" key={m.id} delay={0.08 * i} className={`relative ${offsets[i % offsets.length]}`}>
               <span
                 aria-hidden
-                className="pointer-events-none absolute -top-[0.42em] -left-[0.08em] z-0 font-display text-[clamp(9rem,16vw,15rem)] leading-none text-champanhe italic select-none"
+                className="pointer-events-none absolute -top-[0.42em] -left-[0.08em] z-0 font-display text-[clamp(9rem,22vw,13rem)] lg:text-[clamp(8rem,11vw,12rem)] leading-none text-champanhe italic select-none"
               >
                 {m.initial}
               </span>
-              <div className="relative z-10 pt-16 pl-10 md:pt-20 md:pl-14">
-                <Photo media={m.photo} sizes="(min-width: 768px) 30vw, 90vw" className="aspect-[4/5]" />
-                <h3 className="mt-6 text-[clamp(2.25rem,3.4vw,3rem)]">{m.name}</h3>
+              <div className="relative z-10 pt-16 pl-10 md:pt-20 md:pl-14 lg:pl-10">
+                <Photo media={m.photo} sizes="(min-width: 1024px) 22vw, (min-width: 768px) 44vw, 90vw" className="aspect-[4/5]" />
+                <h3 className="mt-6 text-[clamp(2.25rem,2.8vw,2.75rem)]">{m.name}</h3>
                 {m.role ? (
                   <p className="mt-1 text-suave">{m.role}</p>
                 ) : (

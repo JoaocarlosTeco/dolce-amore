@@ -49,5 +49,5 @@ Nenhum token vai para o site.
 ## Falta do grupo
 
 - Número oficial de WhatsApp e e-mail.
-- Bios dos três.
+- Bios dos quatro.
 - Fotos e vídeos reais, repertório real, depoimentos autorizados, domínio.

@@ -22,6 +22,7 @@ const SLOTS = [
   ['joao', 1200, 1500, 'vinho', 3],
   ['mariana', 1200, 1500, 'linho', 4],
   ['augusto', 1200, 1500, 'vela', 5],
+  ['emerson', 1200, 1500, 'tarde', 20],
   ['cerimonia', 1600, 2000, 'tarde', 6],
   ['momentos', 1600, 1200, 'vinho', 7],
   ['eventos', 1600, 2000, 'noite', 8],

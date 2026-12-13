@@ -52,7 +52,7 @@ export function Footer({ contact }: { contact: Contact }) {
 
         <div className="flex flex-col gap-2 border-t border-marfim/12 pt-8 text-[0.9375rem] text-champanhe/70 sm:flex-row sm:justify-between md:col-span-12">
           <p>© {year} Grupo Dolce Amore</p>
-          <p>João · Mariana · Augusto</p>
+          <p>João · Mariana · Augusto · Emerson</p>
         </div>
       </div>
     </footer>

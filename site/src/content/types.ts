@@ -17,7 +17,7 @@ export type Media = {
 };
 
 export type Member = {
-  id: "joao" | "mariana" | "augusto" | (string & {});
+  id: "joao" | "mariana" | "augusto" | "emerson" | (string & {});
   name: string;
   initial: string;
   role: string | null;

@@ -9,7 +9,7 @@ export const localContent: SiteContent = {
     tagline: "Música ao vivo para os instantes que vocês vão querer lembrar devagar.",
     intro:
       "Voz e instrumentos para casamentos, formaturas, batismos e celebrações em Aracaju, Sergipe.",
-    media: img("hero", "João, Mariana e Augusto", "retrato vertical dos três, luz de fim de tarde, para a abertura do site"),
+    media: img("hero", "João, Mariana, Augusto e Emerson", "retrato vertical dos quatro, luz de fim de tarde, para a abertura do site"),
     video: null,
   },
 
@@ -17,17 +17,18 @@ export const localContent: SiteContent = {
     "Música de cerimônia não é fundo. É o que faz o tempo desacelerar quando a porta se abre.",
 
   about: {
-    title: "Três nomes, um acorde.",
+    title: "Quatro nomes, um acorde.",
     paragraphs: [
-      "O Grupo Dolce Amore é formado por João, Mariana e Augusto, que cantam e tocam em casamentos, cerimônias e eventos em Aracaju, Sergipe.",
-      "Aqui entra a história do grupo: como os três se encontraram, de onde vem o nome e o que guia a escolha de cada música. Este texto será escrito com a voz de vocês.",
+      "O Grupo Dolce Amore é formado por João, Mariana, Augusto e Emerson, que cantam e tocam em casamentos, cerimônias e eventos em Aracaju, Sergipe.",
+      "Aqui entra a história do grupo: como os quatro se encontraram, de onde vem o nome e o que guia a escolha de cada música. Este texto será escrito com a voz de vocês.",
     ],
     provisional: true,
-    group: img("grupo", "João, Mariana e Augusto juntos", "os três juntos, plano aberto, com os instrumentos"),
+    group: img("grupo", "João, Mariana, Augusto e Emerson juntos", "os quatro juntos, plano aberto, com os instrumentos"),
     members: [
       { id: "joao", name: "João", initial: "J", role: "Violão e baixo", bio: null, photo: img("joao", "Retrato de João", "retrato de João com o violão ou o baixo") },
       { id: "mariana", name: "Mariana", initial: "M", role: "Voz", bio: null, photo: img("mariana", "Retrato de Mariana", "retrato de Mariana cantando") },
       { id: "augusto", name: "Augusto", initial: "A", role: "Saxofone e voz", bio: null, photo: img("augusto", "Retrato de Augusto", "retrato de Augusto com o saxofone") },
+      { id: "emerson", name: "Emerson", initial: "E", role: "Piano", bio: null, photo: img("emerson", "Retrato de Emerson", "retrato de Emerson ao piano") },
     ],
   },
 
@@ -77,7 +78,7 @@ export const localContent: SiteContent = {
   ],
 
   gallery: [
-    { photo: img("galeria-01", "Apresentação do Grupo Dolce Amore", "os três em cena, vertical") },
+    { photo: img("galeria-01", "Apresentação do Grupo Dolce Amore", "os quatro em cena, vertical") },
     { photo: img("galeria-02", "Cerimônia ao ar livre", "cerimônia ao ar livre, plano aberto") },
     { photo: img("galeria-03", "Detalhe de instrumento", "detalhe de instrumento, quadrado") },
     { photo: img("galeria-04", "Mariana cantando", "Mariana cantando, vertical") },
@@ -120,6 +121,6 @@ export const localContent: SiteContent = {
   seo: {
     title: "Grupo Dolce Amore | Música ao vivo para casamentos em Aracaju",
     description:
-      "João, Mariana e Augusto: música ao vivo para casamentos, formaturas, batismos e celebrações em Aracaju, Sergipe. Solicite um orçamento.",
+      "João, Mariana, Augusto e Emerson: música ao vivo para casamentos, formaturas, batismos e celebrações em Aracaju, Sergipe. Solicite um orçamento.",
   },
 };

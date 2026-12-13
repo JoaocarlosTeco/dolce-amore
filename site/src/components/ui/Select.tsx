@@ -32,7 +32,8 @@ export function Select({ id, name, options, defaultValue, className = "" }: Prop
     const r = button.current?.getBoundingClientRect();
     if (r) {
       const below = window.innerHeight - r.bottom;
-      setUp(below < 340 && r.top > below);
+      // 88px: o cabeçalho fixo cobre o topo da tela
+      setUp(below < 340 && r.top - 88 >= 340);
     }
     setActive(Math.max(0, options.indexOf(value)));
     setOpen(true);
@@ -61,9 +62,19 @@ export function Select({ id, name, options, defaultValue, className = "" }: Prop
     };
   }, [open]);
 
+  // se a lista não coube na tela, rola a página até ela aparecer inteira
+  useEffect(() => {
+    if (open) list.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [open]);
+
   // mantém a opção ativa visível quando a lista rola
   useEffect(() => {
-    if (open) list.current?.children[active]?.scrollIntoView({ block: "nearest" });
+    const ul = list.current;
+    const el = ul?.children[active] as HTMLElement | undefined;
+    if (!open || !ul || !el) return;
+    // rola só a lista, sem mexer na página
+    if (el.offsetTop < ul.scrollTop) ul.scrollTop = el.offsetTop;
+    else if (el.offsetTop + el.offsetHeight > ul.scrollTop + ul.clientHeight) ul.scrollTop = el.offsetTop + el.offsetHeight - ul.clientHeight;
   }, [open, active]);
 
   function onKeyDown(e: React.KeyboardEvent) {

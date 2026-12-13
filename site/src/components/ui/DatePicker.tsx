@@ -63,13 +63,15 @@ export function DatePicker({ id, name, className = "" }: Props) {
   const button = useRef<HTMLButtonElement>(null);
   const root = useRef<HTMLDivElement>(null);
   const grid = useRef<HTMLDivElement>(null);
+  const pop = useRef<HTMLDivElement>(null);
   const min = today();
 
   function show() {
     const r = button.current?.getBoundingClientRect();
     if (r) {
       const below = window.innerHeight - r.bottom;
-      setUp(below < 400 && r.top > below);
+      // 88px: o cabeçalho fixo cobre o topo da tela
+      setUp(below < 400 && r.top - 88 >= 400);
     }
     setFocus(value ?? today());
     setReady(true);
@@ -109,6 +111,11 @@ export function DatePicker({ id, name, className = "" }: Props) {
         ?.querySelector<HTMLButtonElement>(`[data-day="${iso(focus)}"]`)
         ?.focus({ preventScroll: true });
   }, [open, focus]);
+
+  // se não coube nem embaixo nem em cima, rola a página até o calendário aparecer inteiro
+  useEffect(() => {
+    if (open && ready) pop.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [open, ready]);
 
   function move(d: Date) {
     setFocus(d < min ? min : d);
@@ -177,6 +184,7 @@ export function DatePicker({ id, name, className = "" }: Props) {
 
       <div
         id={gridId}
+        ref={pop}
         role="dialog"
         aria-modal="false"
         aria-label="Escolher a data do evento"

@@ -20,7 +20,7 @@ export function Footer({ contact }: { contact: Contact }) {
         </div>
 
         <nav aria-label="Rodapé" className="md:col-span-3 md:col-start-7">
-          <h2 className="mb-5 font-serif text-base text-ouro italic">Navegue</h2>
+          <h2 className="mb-5 font-display text-base text-ouro italic">Navegue</h2>
           <ul className="space-y-2">
             {nav.map((item) => (
               <li key={item.href}>
@@ -31,7 +31,7 @@ export function Footer({ contact }: { contact: Contact }) {
         </nav>
 
         <div className="md:col-span-3">
-          <h2 className="mb-5 font-serif text-base text-ouro italic">Contato</h2>
+          <h2 className="mb-5 font-display text-base text-ouro italic">Contato</h2>
           <ul className="space-y-2">
             <li>
               <a href={instagramUrl(contact.instagram)} className="ink-link" rel="noopener" target="_blank">

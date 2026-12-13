@@ -33,7 +33,7 @@ export function Photo({ media, sizes, className = "", imgClassName = "", priorit
         />
       </picture>
       {media.provisional && !hideTag ? (
-        <span className={`pointer-events-none absolute ${tagClassName} rounded-full bg-noite/70 px-2.5 py-0.5 font-serif text-[0.8125rem] leading-5 text-marfim italic`}>
+        <span className={`pointer-events-none absolute ${tagClassName} rounded-full bg-noite/70 px-2.5 py-0.5 font-display text-[0.8125rem] leading-5 text-marfim italic`}>
           foto provisória
         </span>
       ) : null}

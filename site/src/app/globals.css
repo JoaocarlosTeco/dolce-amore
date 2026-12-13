@@ -13,8 +13,8 @@
   --color-tinta: #2a0b13;
   --color-suave: #6b5753;
 
-  --font-display: var(--font-bodoni), "Didot", "Bodoni 72", Georgia, serif;
-  --font-serif: var(--font-cormorant), "Garamond", Georgia, serif;
+  --font-display: var(--font-ibarra), "Baskerville", Georgia, serif;
+  --font-sans: var(--font-instrument), "Helvetica Neue", Arial, sans-serif;
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -28,10 +28,10 @@
   body {
     background: var(--color-marfim);
     color: var(--color-tinta);
-    font-family: var(--font-serif);
-    font-size: 1.25rem;
-    line-height: 1.6;
-    font-weight: 500;
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-weight: 400;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
@@ -84,9 +84,9 @@
     align-self: center;
   }
   .marking small {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-style: normal;
-    font-size: 1rem;
+    font-size: 0.875rem;
   }
 
   /* link com traço que se desenha no hover */

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Cormorant_Garamond } from "next/font/google";
+import { Ibarra_Real_Nova, Instrument_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MotionProvider } from "@/components/motion/MotionProvider";
@@ -7,20 +7,18 @@ import { getContent } from "@/lib/content";
 import { instagramUrl, siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Bodoni Moda variável: com o eixo de tamanho óptico, os títulos grandes ganham o contraste Didone da marca.
-const bodoni = Bodoni_Moda({
+// Títulos em Ibarra Real Nova (serifa clássica, itálico de traço largo); texto corrido em Instrument Sans.
+// O logo continua em Bodoni, desenhado em SVG: estas fontes valem só para o texto do site.
+const ibarra = Ibarra_Real_Nova({
   subsets: ["latin"],
   style: ["normal", "italic"],
-  axes: ["opsz"],
-  variable: "--font-bodoni",
+  variable: "--font-ibarra",
   display: "swap",
 });
 
-const cormorant = Cormorant_Garamond({
+const instrument = Instrument_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  variable: "--font-instrument",
   display: "swap",
 });
 
@@ -69,7 +67,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   };
 
   return (
-    <html lang="pt-BR" className={`${bodoni.variable} ${cormorant.variable}`}>
+    <html lang="pt-BR" className={`${ibarra.variable} ${instrument.variable}`}>
       <body>
         <MotionProvider>
           <Header />

@@ -4,6 +4,8 @@ import { useId, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { instagramDm, whatsappUrl } from "@/lib/site";
 import type { Contact } from "@/content/types";
+import { Select } from "@/components/ui/Select";
+import { DatePicker } from "@/components/ui/DatePicker";
 
 
 /**
@@ -61,14 +63,12 @@ export function ContactForm({ contact, occasions }: { contact: Contact; occasion
         <input id={`${id}-nome`} name="nome" required autoComplete="name" className={field} />
       </div>
       <div>
-        <label htmlFor={`${id}-ocasiao`} className={label}>Ocasião</label>
-        <select id={`${id}-ocasiao`} name="ocasiao" className={`${field} appearance-none [&>option]:text-tinta`} defaultValue={options[0]}>
-          {options.map((o) => <option key={o}>{o}</option>)}
-        </select>
+        <label id={`${id}-ocasiao-label`} htmlFor={`${id}-ocasiao`} className={label}>Ocasião</label>
+        <Select id={`${id}-ocasiao`} name="ocasiao" options={options} defaultValue={options[0]} className={field.replace("block ", "")} />
       </div>
       <div>
         <label htmlFor={`${id}-data`} className={label}>Data do evento</label>
-        <input id={`${id}-data`} name="data" type="date" className={`${field} [color-scheme:dark]`} />
+        <DatePicker id={`${id}-data`} name="data" className={field.replace("block ", "")} />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor={`${id}-local`} className={label}>Local ou cidade</label>
@@ -81,7 +81,7 @@ export function ContactForm({ contact, occasions }: { contact: Contact; occasion
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
         <button
           type="submit"
-          className="group inline-flex min-h-12 items-center justify-center gap-3 bg-marfim px-7 py-3 text-[1.0625rem] text-noite transition-colors duration-500 hover:bg-champanhe"
+          className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 whitespace-nowrap bg-marfim px-7 py-3 text-[1.0625rem] text-noite transition-colors duration-500 hover:bg-champanhe"
         >
           {contact.whatsapp ? "Enviar pelo WhatsApp" : "Enviar pelo Instagram"}
           <ArrowRight aria-hidden strokeWidth={1.25} className="size-4 transition-transform duration-500 group-hover:translate-x-1" />

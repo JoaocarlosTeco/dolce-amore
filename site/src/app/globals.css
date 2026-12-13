@@ -103,6 +103,17 @@
   .display-md { font-size: clamp(2.125rem, 4.2vw, 4rem); line-height: 1.02; }
 }
 
+/* listas do repertório abrem e fecham deslizando, onde o navegador permite animar até height: auto */
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  details::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 0.5s var(--ease-out-soft), content-visibility 0.5s allow-discrete;
+  }
+  details[open]::details-content { height: auto; }
+}
+
 /* entrada da abertura em CSS puro: aparece no primeiro quadro, sem esperar o JavaScript */
 @keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
 @keyframes settle { from { transform: scale(1.06); } to { transform: none; } }

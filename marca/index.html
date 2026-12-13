@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grupo Dolce Amore — identidade visual</title>
+<meta name="claude:search" content="Apresentação da identidade visual do Grupo Dolce Amore, dupla de música para casamentos e cerimônias. Mostra o monograma JMA em ligadura de contraste Didone, os três conceitos estudados, as versões do logotipo, paleta vinho e marfim, tipografia e regras de uso. Funciona como um manual de marca ou brand book de uma página.">
+<link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--vinho:#45121F;--bordo:#7A2335;--marrom:#6E4B3A;--champ:#E9DAC1;--marfim:#F7F1E6;--ouro:#A88B5A;--ink:#2A0B13;--soft:#6b5a55;--bg:var(--marfim);--line:#e2d5c0}
+:root[data-theme=dark]{--bg:#2A0B13;--ink:#F7F1E6;--soft:#cdb9a8;--line:#4d2430}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2A0B13;--ink:#F7F1E6;--soft:#cdb9a8;--line:#4d2430}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Cormorant Garamond",Garamond,Georgia,serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:.4em}
+h3{font-size:24px;margin-bottom:.3em}
+p{margin:0 0 1em;max-width:62ch}
+em{font-style:italic}
+.band{padding-block:clamp(48px,7vw,110px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(20px,2vw,24px);color:var(--soft)}
+.small{font-size:15px;color:var(--soft)}
+
+/* abertura */
+.hero{background:var(--vinho);color:var(--marfim);min-height:min(92vh,880px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.hero .sym{padding:clamp(8px,3vw,40px)}
+.hero h1{font-size:clamp(34px,4.6vw,56px);margin-bottom:.5em}
+.hero p{color:var(--champ)}
+.hero .wm{width:min(420px,100%);margin-bottom:clamp(28px,4vw,56px)}
+.hero .names{display:flex;gap:28px;flex-wrap:wrap;font-size:20px;color:var(--champ)}
+.hero .names b{font-family:"Bodoni Moda",serif;font-weight:400;font-size:30px;color:var(--marfim);margin-right:6px}
+
+/* conceito */
+.concept{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.anat{position:relative;background:var(--marfim);border-radius:2px;padding:clamp(16px,3vw,36px)}
+.anat ol{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;color:#4a3a36}
+.anat li{display:grid;grid-template-columns:34px 1fr;align-items:baseline}
+.anat li span{font-family:"Bodoni Moda",serif;font-size:22px;color:var(--bordo)}
+
+/* processo */
+.studies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:36px}
+.study figure{margin:0 0 18px;background:#fbf8f2;aspect-ratio:1;display:grid;place-items:center;padding:14%;border:1px solid var(--line)}
+:root[data-theme=dark] .study figure{border-color:transparent}
+.study .tag{font-family:"Bodoni Moda",serif;font-size:30px;color:var(--bordo);float:left;margin:-4px 12px 0 0;line-height:1}
+:root[data-theme=dark] .study .tag{color:var(--champ)}
+.verdict{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+.verdict .final{background:var(--vinho);padding:12%;aspect-ratio:4/3;display:grid;place-items:center}
+
+/* versões */
+.versions{background:#efe6d6;color:var(--ink)}
+:root[data-theme=dark] .versions{background:#1d0810}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:36px}
+.tile{display:flex;flex-direction:column;gap:12px}
+.tile .pv{flex:1;display:grid;place-items:center;padding:clamp(20px,3.4vw,52px);min-height:240px}
+.tile .cap{font-size:16px;color:var(--soft)}
+.tile .cap b{font-family:"Bodoni Moda",serif;font-weight:400;font-size:19px;color:var(--ink);display:block}
+.w2{grid-column:span 2}.w3{grid-column:span 3}.w4{grid-column:span 4}
+.l{background:var(--marfim)}.d{background:var(--vinho)}.c{background:var(--champ)}.w{background:#fff}
+.sizes{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.sizes img{image-rendering:auto}
+
+/* cores */
+.sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:32px;border:1px solid var(--line)}
+.sw div{padding:110px 16px 16px;font-size:15px;line-height:1.35}
+.sw b{display:block;font-family:"Bodoni Moda",serif;font-weight:400;font-size:19px}
+.ratio{display:flex;height:22px;margin-top:22px}
+.ratio span{display:block}
+
+/* tipografia */
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);margin-top:28px}
+.spec{border-top:1px solid var(--line);padding-top:22px}
+.spec .big{font-family:"Bodoni Moda",serif;font-size:clamp(46px,6vw,78px);line-height:1}
+.spec .big i{font-style:italic}
+.spec .big2{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,5vw,64px);line-height:1;font-weight:500}
+
+/* uso */
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:30px}
+.rules h3{font-size:22px}
+.no{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.no figure{margin:0}
+.no .pv{aspect-ratio:1;display:grid;place-items:center;padding:18%;background:var(--marfim);position:relative;overflow:hidden}
+.no .pv::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--bordo) 50%,transparent calc(50% + 1px))}
+.no figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+
+/* arquivos */
+.files{background:var(--vinho);color:var(--marfim)}
+.files p,.files li{color:var(--champ)}
+.files ul{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px}
+.files li{border-top:1px solid #6a2a3a;padding-top:12px;font-size:17px}
+.files li b{display:block;font-family:"Bodoni Moda",serif;font-weight:400;color:var(--marfim);font-size:19px}
+.files code{font-family:"Cormorant Garamond",serif;font-style:italic}
+.ramo{width:min(520px,80%);margin-top:40px;opacity:.9}
+
+@media(max-width:900px){
+ .hero,.concept,.verdict,.type{grid-template-columns:minmax(0,1fr)}
+ .hero{min-height:auto}
+ .studies,.rules{grid-template-columns:minmax(0,1fr)}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .w2,.w3,.w4{grid-column:span 2}
+ .sw{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .no{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .files ul{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){.grid .tile{grid-column:span 2}.sw div{padding-top:70px}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="sym"><img src="svg/monograma-jma-fundo-escuro.svg" alt="Monograma JMA em marfim"></div>
+  <div>
+    <img class="wm" src="svg/logo-principal-fundo-escuro.svg" alt="Grupo Dolce Amore">
+    <h1>Três nomes, um acorde.</h1>
+    <p class="lead" style="color:var(--champ)">A identidade nasce de uma ligadura desenhada à mão em que cada letra empresta um traço à seguinte. Ninguém some, e nenhuma letra fica sozinha.</p>
+    <div class="names"><span><b>J</b>João</span><span><b>M</b>Mariana</span><span><b>A</b>Augusto</span></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap concept">
+    <div>
+      <h2>Um traço só, três vozes</h2>
+      <p>A haste do <em>J</em> é a primeira haste do <em>M</em>. A subida fina do <em>M</em> já é a perna esquerda do <em>A</em>. O resultado é um desenho contínuo, como uma frase musical que passa de um instrumento para o outro sem pausa.</p>
+      <p>O contraste vem da tradição Didone: o que desce para a direita é grosso, o que sobe é filete. Essa regra de caligrafia com pena larga dá ao símbolo o ar de tipografia clássica, sem cair em convite de casamento.</p>
+      <p class="small">Sem corações, notas musicais, alianças ou flores prontas. A musicalidade está no ritmo dos traços grossos e finos, e a união está na própria construção das letras.</p>
+    </div>
+    <div class="anat">
+      <img src="svg/monograma-jma-cor.svg" alt="Monograma JMA em vinho">
+      <ol>
+        <li><span>J</span>Haste vertical que vira gancho e termina em gota, abaixo da linha.</li>
+        <li><span>M</span>Haste do J, diagonal grossa até o vértice e subida em filete.</li>
+        <li><span>A</span>Nasce do filete do M, com perna grossa, travessão fino e serifa.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Três caminhos antes da escolha</h2>
+    <p class="lead">Cada conceito parte de uma ideia diferente de união, e não de uma troca de cor.</p>
+    <div class="studies">
+      <article class="study">
+        <figure><img src="processo/conceito-A-classico-editorial.svg" alt="Conceito A: capitulares Didone entrelaçadas"></figure>
+        <span class="tag">A</span>
+        <h3>Clássico editorial</h3>
+        <p>Capitulares Didone sobrepostas. O J funde a haste com o M e o M passa por cima do A, com um respiro de entrelaçamento. É elegante e familiar, mas pesa à direita e perde nitidez no favicon.</p>
+      </article>
+      <article class="study">
+        <figure><img src="processo/conceito-B-organico.svg" alt="Conceito B: J cursivo com caule e folhas"></figure>
+        <span class="tag">B</span>
+        <h3>Orgânico artístico</h3>
+        <p>Um J cursivo, gestual, abraça o M e o A, e da cauda nasce um caule fino com três folhas. Tem calor e movimento, mas o J domina e o raminho aproxima a marca da papelaria de casamento.</p>
+      </article>
+      <article class="study">
+        <figure><img src="processo/conceito-C-contemporaneo.svg" alt="Conceito C: monolinha contínua JMA"></figure>
+        <span class="tag">C</span>
+        <h3>Contemporâneo minimalista</h3>
+        <p>Uma única linha de pontas arredondadas escreve J, M e A, emprestando traços entre as letras. É a ideia mais forte de união, mas em monolinha fica fria e técnica para o universo da dupla.</p>
+      </article>
+    </div>
+    <div class="verdict">
+      <div class="final"><img src="svg/monograma-jma-fundo-escuro.svg" alt="Monograma final"></div>
+      <div>
+        <h3 style="font-size:clamp(28px,3vw,38px)">A escolha: a estrutura de C com o contraste de A</h3>
+        <p>A ligadura contínua de C é o que torna a marca autoral e memorável, porque nenhum outro monograma JMA é construído assim. Desenhada com o contraste e as serifas finas de A, ela ganha sofisticação editorial e funciona como tipografia de verdade.</p>
+        <p>Do conceito B fica o traço botânico, fora do logotipo, como elemento de apoio para materiais impressos e o site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band versions">
+  <div class="wrap">
+    <h2>Versões da marca</h2>
+    <p class="lead">Todos os arquivos são vetores com o texto convertido em curvas. Não dependem de fontes instaladas.</p>
+    <div class="grid">
+      <div class="tile w4"><div class="pv l"><img src="svg/logo-horizontal-cor.svg" alt="Logotipo horizontal"></div><div class="cap"><b>Horizontal</b>Site, assinatura de e-mail, cabeçalhos e rodapés.</div></div>
+      <div class="tile w2"><div class="pv l"><img src="svg/logo-vertical-cor.svg" alt="Logotipo vertical" style="max-width:240px"></div><div class="cap"><b>Vertical</b>Capas, convites de proposta, impressos.</div></div>
+      <div class="tile w3"><div class="pv d"><img src="svg/logo-principal-fundo-escuro.svg" alt="Logotipo principal em fundo escuro"></div><div class="cap"><b>Principal, fundo escuro</b>O nome escrito, para vídeos e fotos escuras.</div></div>
+      <div class="tile w3"><div class="pv l"><img src="svg/logo-principal-cor.svg" alt="Logotipo principal"></div><div class="cap"><b>Principal</b><em>Dolce</em> em romano e <em>Amore</em> em itálico, com Grupo em versaletes.</div></div>
+      <div class="tile w2"><div class="pv w"><img src="svg/monograma-jma-monocromatica.svg" alt="Monograma monocromático" style="max-width:200px"></div><div class="cap"><b>Monocromática</b>Carimbo, gravação, jornal, fax.</div></div>
+      <div class="tile w2"><div class="pv c"><img src="svg/logo-vertical-monocromatica.svg" alt="Logotipo vertical monocromático" style="max-width:200px"></div><div class="cap"><b>Mono sobre champanhe</b>Hot stamping e papéis texturizados.</div></div>
+      <div class="tile w2"><div class="pv d"><img src="svg/logo-horizontal-fundo-escuro.svg" alt="Horizontal em fundo escuro"></div><div class="cap"><b>Fundo escuro</b>Marfim com Grupo em champanhe.</div></div>
+      <div class="tile w3"><div class="pv l"><div class="sizes">
+        <img src="favicon/favicon-16.png" width="16" height="16" alt="Favicon 16 px">
+        <img src="favicon/favicon-32.png" width="32" height="32" alt="Favicon 32 px">
+        <img src="favicon/favicon-48.png" width="48" height="48" alt="Favicon 48 px">
+        <img src="favicon/apple-touch-icon.png" width="90" height="90" alt="Ícone 180 px">
+      </div></div><div class="cap"><b>Favicon e ícones</b>Versão de tamanho pequeno, com filetes reforçados para não sumir em 16 px.</div></div>
+      <div class="tile w3"><div class="pv l" style="gap:24px;display:flex;justify-content:center;flex-wrap:wrap">
+        <img src="instagram/perfil-instagram.png" alt="Perfil do Instagram" style="width:150px;border-radius:50%">
+        <img src="instagram/perfil-instagram-claro.png" alt="Perfil do Instagram claro" style="width:150px;border-radius:50%;box-shadow:0 0 0 1px #e2d5c0">
+      </div><div class="cap"><b>Perfil do Instagram</b>O símbolo cabe inteiro no recorte circular. Vinho é a versão padrão.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Cores</h2>
+    <p class="lead">Vinho e marfim fazem quase todo o trabalho. O dourado envelhecido aparece só em filetes e detalhes, nunca no símbolo.</p>
+    <div class="sw" id="sw"></div>
+    <div class="ratio" id="ratio" aria-label="Proporção de uso das cores"></div>
+    <p class="small" style="margin-top:10px">Proporção sugerida em uma peça: marfim 55%, vinho 25%, champanhe 10%, bordô 5%, marrom 3%, ouro velho 2%.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Tipografia</h2>
+    <div class="type">
+      <div class="spec">
+        <div class="big">Dolce <i>Amore</i></div>
+        <p style="margin-top:16px"><b>Bodoni Moda</b>, romano e itálico. Títulos, nomes e o logotipo. O par romano e itálico é a assinatura tipográfica da marca: firmeza e gesto na mesma linha.</p>
+      </div>
+      <div class="spec">
+        <div class="big2">Cerimônia ao vivo</div>
+        <p style="margin-top:16px"><b>Cormorant Garamond</b>, 400 a 600. Textos, legendas e a palavra Grupo. Tem a mesma família de contraste, mais calma para leitura longa.</p>
+      </div>
+    </div>
+    <p class="small" style="margin-top:20px">As duas são fontes livres (SIL Open Font License) do Google Fonts, prontas para o site.</p>
+  </div>
+</section>
+
+<section class="band versions">
+  <div class="wrap">
+    <h2>Como usar</h2>
+    <div class="rules">
+      <div><h3>Área de respiro</h3><p>Em volta da marca, deixe livre pelo menos a altura do travessão do A até o topo do símbolo, cerca de um terço da altura do monograma.</p></div>
+      <div><h3>Tamanho mínimo</h3><p>Monograma padrão a partir de 64 px na tela ou 15 mm impresso. Abaixo disso, use o arquivo <em>monograma-jma-pequeno</em>. Horizontal a partir de 180 px ou 40 mm.</p></div>
+      <div><h3>Sobre fotografias</h3><p>Use marfim sobre áreas escuras e vinho sobre áreas claras e lisas. Como marca d'água, o monograma branco com 40 a 60% de opacidade, num canto com céu, parede ou tecido.</p></div>
+    </div>
+    <div class="no">
+      <figure><div class="pv"><img src="svg/monograma-jma-cor.svg" alt="" style="transform:scaleX(1.35)"></div><figcaption>Não distorcer.</figcaption></figure>
+      <figure><div class="pv"><img src="svg/monograma-jma-cor.svg" alt="" style="filter:drop-shadow(6px 6px 4px rgba(0,0,0,.45))"></div><figcaption>Sem sombras ou brilhos.</figcaption></figure>
+      <figure><div class="pv" style="background:#b89a6a"><img src="svg/monograma-jma-fundo-escuro.svg" alt=""></div><figcaption>Sem fundos de pouco contraste.</figcaption></figure>
+      <figure><div class="pv"><img src="svg/monograma-jma-cor.svg" alt="" style="transform:rotate(-14deg)"></div><figcaption>Não girar nem recompor letras.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band files">
+  <div class="wrap">
+    <h2>Arquivos entregues</h2>
+    <p>Pasta <code>Documents\Dev\dolce-amore\marca</code>. SVG para tudo que é vetor e PNG transparente em alta resolução.</p>
+    <ul id="files"></ul>
+    <img class="ramo" src="svg/ramo-apoio-fundo-escuro.svg" alt="Ramo em traço fino, elemento de apoio">
+    <p class="small" style="color:var(--champ);margin-top:14px">Ramo em traço fino: elemento de apoio para cantos de impressos, divisórias do site e vídeos. Nunca encostado no logotipo.</p>
+  </div>
+</section>
+
+<script>
+{
+  const cores=[
+    ['Marfim','#F7F1E6','Fundo principal','#2A0B13'],
+    ['Champanhe','#E9DAC1','Fundos secundários, Grupo no escuro','#2A0B13'],
+    ['Ouro velho','#A88B5A','Filetes e detalhes','#fff'],
+    ['Marrom quente','#6E4B3A','Textos de apoio, fotos','#F7F1E6'],
+    ['Bordô','#7A2335','Grupo no claro, destaques','#F7F1E6'],
+    ['Vinho profundo','#45121F','Cor da marca','#F7F1E6'],
+  ];
+  document.getElementById('sw').innerHTML=cores.map(([n,h,u,t])=>`<div style="background:${h};color:${t}"><b>${n}</b>${h}<br>${u}</div>`).join('');
+  const prop=[['#F7F1E6',55],['#45121F',25],['#E9DAC1',10],['#7A2335',5],['#6E4B3A',3],['#A88B5A',2]];
+  document.getElementById('ratio').innerHTML=prop.map(([c,p])=>`<span style="background:${c};width:${p}%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)"></span>`).join('');
+  const files=[
+    ['svg/','Logotipos principal, horizontal, vertical e monograma em cor, monocromática e fundo escuro; monograma branco para marca d’água; versão pequena; ramo de apoio.'],
+    ['png/','Os mesmos em PNG transparente, de 2000 a 3600 px de largura, e a assinatura de e-mail em 600 e 1200 px.'],
+    ['favicon/','favicon.svg, favicon.ico (16, 32, 48), apple-touch-icon 180 px e ícones 192 e 512 px.'],
+    ['instagram/','Perfil em 1080 × 1080, versão vinho e versão marfim, em SVG e PNG.'],
+    ['processo/','Os três conceitos estudados, para registro.'],
+    ['fonte/','O gerador: o desenho é código, então qualquer ajuste regenera todas as versões de uma vez.'],
+  ];
+  document.getElementById('files').innerHTML=files.map(([f,d])=>`<li><b>${f}</b>${d}</li>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+
+# gerados no build
+site/.next/
+site/out/
+site/public/media/
+site/src/content/media.json
+site/next-env.d.ts
+site/*.tsbuildinfo
+studio/dist/
+studio/.sanity/
